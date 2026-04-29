@@ -1,0 +1,7 @@
+numpy
+torch
+librosa
+soundfile
+transformers
+tqdm
+faiss-cpu
